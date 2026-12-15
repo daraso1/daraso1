@@ -1,16 +1,14 @@
-## Hi there 👋
-
-<!--
-**daraso1/daraso1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hi there, I'm Daniel Rafael
+## Aboute me
+AI Trainer | Training AI Models at Outlier and DataAnnotation
+Aspiring Software Engineer from Brasília, Brazil
+urrently learning Python
+## What I do
+Training and evaluating AI Models
+Learning Software Engineering
+Studying Python
+## Currently Learning
+Python
+GIt & GitHub
+AI Evaluation
+## Let's connect - Brasilia, Brazil
